@@ -9,7 +9,7 @@ import { getTopic } from '../../data/blogData'
 import BlogShareFloat from '../blog/BlogShareFloat'
 import SocialIcon from '../ui/SocialIcon'
 
-const nav = [['Work', '/work'], ['Services', '/services'], ['Blog', '/blogs'], ['About', '/about'], ['Contact', '/contact']]
+const nav = [['Work', '/work'], ['Services', '/services'], ['About', '/about'], ['Contact', '/contact']]
 
 function LocalTime() {
   const format = () => new Intl.DateTimeFormat('en-IN', { timeZone: siteConfig.timezone, hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date())
@@ -23,7 +23,7 @@ export default function SiteLayout({ children }) {
   const [scrolled, setScrolled] = useState(false)
   const menuButtonRef = useRef(null)
   const location = useLocation()
-  const isBlog = location.pathname.startsWith('/blogs')
+  const isBlog = false // Blog routes are temporarily disabled.
   const blogTopic = isBlog ? getTopic(location.pathname.split('/')[2]) : null
   const closeMenu = useCallback(() => setOpen(false), [])
   usePageSeo(location.pathname)

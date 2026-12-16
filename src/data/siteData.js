@@ -1,3 +1,4 @@
+import { additionalProjects } from './additionalProjects'
 import yourLiteraryWorldLogo from '../assets/projects/proj1/img1.svg'
 import yourLiteraryWorldStorefront from '../assets/projects/proj1/img2.png'
 import myIndiaVenturesLogo from '../assets/projects/proj2/img1.webp'
@@ -107,6 +108,7 @@ export const projects = [
     ],
     liveUrl: 'https://sydarttech.com/',
   },
+  ...additionalProjects,
 ]
 
 export const industries = ['Startups', 'Real estate', 'Professional services', 'Retail & commerce', 'Hospitality', 'Health & wellness', 'Education', 'Agencies']

@@ -9,38 +9,6 @@
     <lastmod>2026-08-16</lastmod>
   </url>
   <url>
-    <loc>https://jigarveera.in/blogs</loc>
-    <lastmod>2026-10-03</lastmod>
-  </url>
-  <url>
-    <loc>https://jigarveera.in/blogs/ruby</loc>
-    <lastmod>2026-10-03</lastmod>
-  </url>
-  <url>
-    <loc>https://jigarveera.in/blogs/field-notes</loc>
-    <lastmod>2026-10-03</lastmod>
-  </url>
-  <url>
-    <loc>https://jigarveera.in/blogs/field-notes/note-01</loc>
-    <lastmod>2026-10-03</lastmod>
-  </url>
-  <url>
-    <loc>https://jigarveera.in/blogs/field-notes/note-02</loc>
-    <lastmod>2026-10-03</lastmod>
-  </url>
-  <url>
-    <loc>https://jigarveera.in/blogs/studio-notes</loc>
-    <lastmod>2026-10-03</lastmod>
-  </url>
-  <url>
-    <loc>https://jigarveera.in/blogs/studio-notes/note-01</loc>
-    <lastmod>2026-10-03</lastmod>
-  </url>
-  <url>
-    <loc>https://jigarveera.in/blogs/studio-notes/note-02</loc>
-    <lastmod>2026-10-03</lastmod>
-  </url>
-  <url>
     <loc>https://jigarveera.in/services/web-development</loc>
     <lastmod>2026-08-16</lastmod>
   </url>
@@ -104,4 +72,9 @@
     <loc>https://jigarveera.in/terms</loc>
     <lastmod>2026-08-16</lastmod>
   </url>
+  <url><loc>https://jigarveera.in/work/blabber-all-day</loc></url>
+  <url><loc>https://jigarveera.in/work/tabby-tiger</loc></url>
+  <url><loc>https://jigarveera.in/work/nasi-fashion-house</loc></url>
+  <url><loc>https://jigarveera.in/work/lazy-suzy-bengaluru</loc></url>
+  <url><loc>https://jigarveera.in/work/kaapi-house</loc></url>
 </urlset>

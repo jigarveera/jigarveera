@@ -76,7 +76,7 @@ export default function HomePage() {
         <div className="project-grid">
           {projects.map((project, index) => (
             <motion.article className={`project-card project-${index + 1}`} key={project.title} {...reveal}>
-              <div className="project-image"><img src={project.media[0].src} alt={project.media[0].alt} loading="lazy" /><span>{project.typeLabel}</span></div>
+              <div className="project-image"><img className={project.media[0].className} src={project.media[0].src} alt={project.media[0].alt} loading="lazy" /><span>{project.typeLabel}</span></div>
               <div className="project-info"><p>{project.services.join(' · ')}</p><span>{project.year}</span><h3>{project.title}</h3><p className="project-description">{project.excerpt}</p><Link to={`/work/${project.slug}`}>View case study →</Link></div>
             </motion.article>
           ))}
